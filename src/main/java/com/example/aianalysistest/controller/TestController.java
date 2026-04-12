@@ -1,4 +1,4 @@
-package com.example.aianalysis.controller;
+package com.example.aianalysistest.controller;
 
 import org.springframework.web.bind.annotation.*;
 

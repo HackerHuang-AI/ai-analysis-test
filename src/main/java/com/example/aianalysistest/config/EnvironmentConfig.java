@@ -1,8 +1,9 @@
-package com.example.aianalysis.config;
+package com.example.aianalysistest.config;
 
 import org.springframework.beans.factory.annotation.Value;
 import org.springframework.context.annotation.Configuration;
 import org.springframework.context.annotation.PropertySource;
+
 /**
  * @Description: 环境配置类
  * @ProjectName: ai-analysis
