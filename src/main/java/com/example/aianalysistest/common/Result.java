@@ -1,14 +1,14 @@
 package com.example.aianalysistest.common;
 
+import lombok.AllArgsConstructor;
 import lombok.Data;
 import lombok.NoArgsConstructor;
-import lombok.AllArgsConstructor;
 
 /**
  * @Description:
  * @ProjectName: ai-analysis-test
  * @Package: com.example.aianalysistest.common
- * @ClassName: A
+ * @ClassName: Result
  * @Author: HUANGcong
  * @Date: Created in 22:42 2026/4/12
  * @Version: 1.0

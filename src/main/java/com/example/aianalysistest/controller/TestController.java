@@ -7,8 +7,8 @@ import java.util.Map;
 
 /**
  * @Description:
- * @ProjectName: ai-analysis
- * @Package: com.example.aianalysis.controller
+ * @ProjectName: ai-analysis-test
+ * @Package: com.example.aianalysistest.controller
  * @ClassName: TestController
  * @Author: HUANGcong
  * @Date: Created in 17:05 2026/4/12

@@ -6,8 +6,8 @@ import org.springframework.context.annotation.PropertySource;
 
 /**
  * @Description: 环境配置类
- * @ProjectName: ai-analysis
- * @Package: com.example.aianalysis.config
+ * @ProjectName: ai-analysis-test
+ * @Package: com.example.aianalysistest.config
  * @ClassName: EnvironmentConfig
  * @Author: HUANGcong
  * @Date: Created in 17:13 2026/4/12
