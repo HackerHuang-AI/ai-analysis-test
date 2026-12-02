@@ -24,5 +24,8 @@ public interface TestThriftA {
     public void testA2();
 
     @ThriftMethod
-    public void testA3();
+    public void testA4();
+
+    @ThriftMethod
+    public void testA3(Integer a, String b);
 }

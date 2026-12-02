@@ -22,7 +22,12 @@ public class TestThriftAServiceImpl implements TestThriftA {
     }
 
     @Override
-    public void testA3() {
+    public void testA3(Integer a, String b) {
+
+    }
+
+    @Override
+    public void testA4() {
 
     }
 }
